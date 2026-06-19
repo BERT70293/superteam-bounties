@@ -1,0 +1,19 @@
+# watch.fun — Get Mert's Attention
+
+@0xMert_ been following your takes on solana consumer apps. you keep saying we need things normal people actually want to use. something that isn't another defi fork
+
+watch.fun is exactly that
+
+it's a luxury watch drop platform on solana. you can win a rolex, audemars piguet, or patek philippe for as little as $19. each drop is drawn live, on-chain, fully verifiable
+
+not a raffle. not a lottery. a transparent on-chain draw where you can verify the randomness yourself
+
+they've done multiple drops already. winners are real. the watches ship. it's not vaporware
+
+why this matters for solana — this is the kind of consumer application that brings in people who don't care about defi or nfts. they care about watches. and they end up using solana without even thinking about it
+
+we're trying to bring you on as an advisor. the team is building the most exciting consumer app on solana and your experience scaling helius and understanding developer infra would be huge for them
+
+check out watch.fun and let them know what you think. this is the real consumer breakout solana has been waiting for
+
+@watchdotfun @superteam @SolanaCollectiv

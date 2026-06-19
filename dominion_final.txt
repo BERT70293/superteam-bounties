@@ -1,0 +1,32 @@
+# Dominion Alpha Vault Whitelist — Twitter Thread
+
+this might be the most obvious trade on solana right now and nobody's talking about it
+
+dominion is tokenizing physical silver 1:1 on solana. actual silver. in vaults. audited
+
+they're running an alpha vault whitelist campaign. early buyers get a 10% discount versus spot price. that's free money if you believe silver holds value (it does)
+
+here's what you need to know:
+
+dominion isn't another synthetic rwa play. each token is backed by one ounce of physical silver held in audited vaults. you can verify on-chain. no trust-me-bro economics
+
+why silver?
+
+gold's already been tokenized to death. silver is the gap. $1.5T market cap, critical industrial metal (solar panels, evs, electronics), and it's been range-bound for two years. that setup doesn't last forever
+
+the alpha vault is their pre-launch whitelist. you sign up, you get early access, you get 10% off the spot price. there's a limited allocation and once it's gone it's gone
+
+what i like about this vs other rwa projects:
+
+- actual physical backing, audited, not a promise
+- on solana so fees are basically zero
+- 10% discount is genuine alpha, not marketing fluff
+- silver is an inflation hedge that also has industrial demand
+
+the risk is obvious — silver price tanks, your token drops. but that's the same risk as holding physical silver. the 10% discount gives you a buffer
+
+if you're looking for a real-world asset play on solana that isn't just another stablecoin wrapper, this is worth a look
+
+sign up at dominion.market before the whitelist closes
+
+@DominionMarket @superteam @SolanaCollectiv

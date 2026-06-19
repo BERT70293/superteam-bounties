@@ -1,0 +1,27 @@
+# Hubra — Solana's Staking Infrastructure Layer
+
+solana staking is fragmented. you've got native staking, liquid staking on half a dozen platforms, leveraged staking if you know where to look. managing all of it across different dashboards is a mess
+
+hubra is fixing this by building the end-to-end staking operating system for solana
+
+what they do:
+
+native staking — delegate sol directly, earn rewards, no middleman
+
+liquid staking — get rasol, their liquid staking token. stake once, use rasol in defi, earn staking yield simultaneously
+
+leveraged staking — for people who understand the risks and want amplified exposure to staking yields
+
+all of it managed from one dashboard. one interface. one unified experience
+
+why this matters:
+
+solana has over 400 million sol staked. the staking infrastructure should be as seamless as the network itself. right now it's not. hubra is making it that way
+
+the rasol token is interesting in particular. liquid staking tokens are becoming the backbone of solana defi — lending protocols use them as collateral, dexes use them in liquidity pools. the team that captures lst dominance controls a massive chunk of the ecosystem
+
+risks: leveraged staking carries liquidation risk, smart contract risk on a new platform, and lst liquidity is still developing. dyor as always
+
+but the vision is solid. unified staking infra for the fastest blockchain in crypto. worth watching
+
+@HubraOfficial @superteam @SolanaCollectiv
